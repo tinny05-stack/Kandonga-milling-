@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 120" role="img" aria-labelledby="title desc">
+  <title id="title">KANDONGA Milling Company</title>
+  <desc id="desc">Logo for KANDONGA Milling Company — stylised K and company name</desc>
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0%" stop-color="#2E7D32" />
+      <stop offset="100%" stop-color="#4CAF50" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="transparent" />
+  <g transform="translate(24,18)">
+    <circle cx="42" cy="42" r="36" fill="url(#g)" />
+    <text x="42" y="54" font-family="Poppins, Arial, sans-serif" font-weight="700" font-size="40" fill="#fff" text-anchor="middle" alignment-baseline="central">K</text>
+    <text x="110" y="52" font-family="Poppins, Arial, sans-serif" font-weight="600" font-size="28" fill="#1B5E20">KANDONGA</text>
+    <text x="110" y="78" font-family="Open Sans, Arial, sans-serif" font-weight="400" font-size="12" fill="#4b4b4b">Milling Company</text>
+  </g>
+</svg>

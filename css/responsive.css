@@ -1,0 +1,115 @@
+/* ==========================================================================
+   RESPONSIVE.CSS — breakpoints: >=1400 large desktop, <=1200 laptop,
+   <=992 tablet, <=768 mobile-landscape, <=560 mobile
+   ========================================================================== */
+
+/* ---------- Large desktop polish ---------- */
+@media (min-width: 1400px) {
+  .container { max-width: 1320px; }
+}
+
+/* ---------- Laptop / small desktop (<=1200px) ---------- */
+@media (max-width: 1200px) {
+  .stats-grid { grid-template-columns: repeat(5, 1fr); gap: var(--space-sm); }
+  .footer-grid { grid-template-columns: 1.6fr 1fr 1fr 1.2fr; }
+  .process-flow { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* ---------- Tablet (<=992px) ---------- */
+@media (max-width: 992px) {
+  :root { --nav-height: 72px; }
+
+  .hamburger { display: flex; }
+  .nav-links, .nav-cta .btn-outline-dark { display: none; }
+
+  .nav-menu {
+    position: fixed;
+    top: 0; right: 0;
+    width: min(320px, 82vw);
+    height: 100vh;
+    background: var(--color-white);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 100px var(--space-lg) var(--space-lg);
+    gap: var(--space-lg);
+    transform: translateX(100%);
+    transition: var(--transition);
+    z-index: 1050;
+    box-shadow: var(--shadow-lg);
+  }
+  .nav-menu.open { transform: translateX(0); }
+  .nav-menu .nav-links { display: flex; flex-direction: column; gap: var(--space-md); }
+  .nav-menu .nav-links a, .nav-menu .nav-links a::after { color: var(--color-text) !important; }
+  .navbar .nav-cta { display: none; }
+  .nav-menu .nav-cta { display: flex; flex-direction: column; width: 100%; }
+  .nav-menu .nav-cta .btn { width: 100%; }
+
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  .about-preview { grid-template-columns: 1fr; }
+  .about-preview-media { margin-bottom: var(--space-lg); }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .stats-grid { grid-template-columns: repeat(3, 1fr); }
+  .process-flow { grid-template-columns: repeat(3, 1fr); }
+  .contact-grid { grid-template-columns: 1fr; }
+  .cert-grid { grid-template-columns: repeat(2, 1fr); }
+  .masonry-grid { columns: 3 220px; }
+  .gallery-preview-grid { grid-template-columns: repeat(3, 1fr); }
+  .gallery-preview-grid a:nth-child(4) { display: none; }
+}
+
+/* ---------- Mobile landscape / small tablet (<=768px) ---------- */
+@media (max-width: 768px) {
+  .section { padding: var(--space-xl) 0; }
+  h1 { font-size: 2.2rem; }
+  h2 { font-size: 1.7rem; }
+
+  .hero { min-height: 560px; }
+  .hero-content { max-width: 100%; }
+  .hero-scroll { display: none; }
+
+  .grid-4, .grid-3, .grid-2 { grid-template-columns: 1fr; }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .process-flow { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: 1fr; gap: var(--space-md); }
+  .cert-grid { grid-template-columns: 1fr 1fr; }
+  .masonry-grid { columns: 2 180px; }
+  .gallery-preview-grid { grid-template-columns: repeat(2, 1fr); }
+  .gallery-preview-grid a:nth-child(4) { display: block; }
+
+  .form-row { grid-template-columns: 1fr; }
+  .testimonial-card { min-width: 88vw; }
+
+  .footer-bottom { flex-direction: column; text-align: center; }
+
+  .lightbox-prev, .lightbox-next { width: 38px; height: 38px; }
+  .lightbox { padding: var(--space-sm); }
+}
+
+/* ---------- Mobile (<=560px) ---------- */
+@media (max-width: 560px) {
+  .container { padding: 0 var(--space-sm); }
+  .section { padding: var(--space-lg) 0; }
+
+  .hero-content h1 { font-size: 2rem; }
+  .hero-actions { flex-direction: column; align-items: stretch; }
+  .hero-actions .btn { width: 100%; }
+
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .stat-number { font-size: 1.9rem; }
+
+  .process-flow { grid-template-columns: 1fr 1fr; }
+
+  .cta-section { margin: 0; border-radius: 0; padding: var(--space-xl) var(--space-sm); }
+
+  .cert-grid { grid-template-columns: 1fr; }
+  .masonry-grid { columns: 1; }
+
+  .page-header { height: 38vh; min-height: 260px; }
+
+  .whatsapp-float, .back-to-top { width: 50px; height: 50px; }
+  .whatsapp-float { bottom: var(--space-sm); left: var(--space-sm); }
+  .back-to-top { bottom: var(--space-sm); right: var(--space-sm); }
+
+  .contact-form-wrap { padding: var(--space-md); }
+}
